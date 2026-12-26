@@ -5,7 +5,7 @@
 
 I build tools that make AI failures reproducible. I work in Python and JavaScript on agent testing, evaluation and data automation.
 
-**[Personal website](https://kx-36.github.io/?lang=en)** · [中文主页](https://kx-36.github.io/?lang=zh) · [Agent playground](https://kx-36.github.io/?lang=en#playground)
+**[Personal website](https://kx-36.github.io/?lang=en)** · [中文主页](https://kx-36.github.io/?lang=zh) · [Agent playground](https://kx-36.github.io/?lang=en#playground) · [Upstream work](https://kx-36.github.io/?lang=en#contributions)
 
 ### [EvalTwins](https://github.com/kx-36/evaltwins) — Which case got worse?
 
@@ -27,6 +27,11 @@ The [Python harness](https://github.com/kx-36/ackdrop#run-it-in-a-minute) runs o
 
 A missing outcome and a known failure tell us different things. This [small Python example](https://github.com/kx-36/FedMem-VOI/blob/main/demo.py) uses synthetic data to show how much that distinction can change a comparison between two policies.
 
+### Upstream work
+
+- [Vega-Lite #10033](https://github.com/vega/vega-lite/pull/10033) · A shared brush can lose its initial range on the second chart. The proposed fix keeps the range with the right view and field. [Four compiler checks](https://github.com/kx-36/kx-36/tree/main/repro#vega-lite)
+- [Papa Parse #1259](https://github.com/mholt/PapaParse/pull/1259) · A partial row can make a semicolon CSV look like a single column. The proposed fix samples complete records. [Try all 21 chunk sizes](https://github.com/kx-36/kx-36/tree/main/repro#papa-parse)
+
 <details>
 <summary>中文简介</summary>
 
@@ -36,5 +41,7 @@ A missing outcome and a known failure tell us different things. This [small Pyth
 - **[SplitSSE](https://kx-36.github.io/splitsse/?lang=zh)**　拖动字节切点，复现流式回答里的乱码。也能用[本地命令行](https://github.com/kx-36/splitsse/blob/main/README.zh-CN.md) 测试自己的解析器。[联用示例](https://github.com/kx-36/splitsse/blob/main/README.zh-CN.md#连到-evaltwins)会把两种解码器的实测结果交给 EvalTwins 比较。
 - **[AckDrop](https://kx-36.github.io/ackdrop/?lang=zh)**　发邮件时遇到超时，重试会不会多发一封？切换两种故障场景，看看收件箱里发生了什么。也可以直接[挑战五道题](https://kx-36.github.io/ackdrop/?lang=zh&mode=quiz)。
 - **[FedMem-VOI](https://github.com/kx-36/FedMem-VOI/blob/main/demo.py)**　用合成数据演示怎样区分「没有反馈」和「确认失败」，并计算两种策略表现差值的上下界。
+
+[开源贡献与复现步骤](https://github.com/kx-36/kx-36/tree/main/repro#中文说明) · 用真实的 Vega-Lite 编译器和 Papa Parse 解析器，分别核对共享选区和 CSV 分块读取。
 
 </details>
